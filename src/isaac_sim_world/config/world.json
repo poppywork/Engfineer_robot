@@ -1,0 +1,11 @@
+{
+  "table_size": [0.15, 0.42, 0.25],
+  "base_position": [-0.405, 0.0, 0.040797],
+  "energyunit_xy": [0.0, -0.14],
+  "energyunit2_xy": [0.0, 0.11],
+  "energyunit_mass": 0.30358694,
+  "tcp_offset": [0.0, 0.0, 0.140],
+  "return_grasp_depth": 0.125,
+  "physics_hz": 240,
+  "home": [0, 0, 0, 0, 0, 0]
+}

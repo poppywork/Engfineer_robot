@@ -1,0 +1,28 @@
+realtime_inference:
+  ros__parameters:
+    width: 640
+    height: 480
+    fps: 30
+    imgsz: 640
+    confidence: 0.5
+    model: ""
+    save_dir: ""
+    frame_id: camera_color_optical_frame
+    max_skew_ms: 35
+    min_depth_m: 0.15
+    max_depth_m: 6.0
+    erode_px: 1
+    voxel_m: 0.0
+    outlier_neighbors: 0
+    outlier_std: 2.0
+    # 在对齐深度的原像素网格上处理，距离单位米
+    clean_target: true
+    filter_neighbors: 20
+    outlier_sigma: 6.0
+    minimum_threshold_m: 0.010
+    local_depth_gap_m: 0.005
+    cluster_radius_m: 0.008
+    cluster_min_points: 10
+    cluster_max_distance_m: 0.08
+    max_object_points: 30000
+    min_object_points: 50

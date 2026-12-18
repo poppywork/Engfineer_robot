@@ -1,0 +1,8 @@
+*.egg-info/
+datasets/**
+models/**
+!**/
+!.gitkeep
+runs/
+__pycache__/
+results/

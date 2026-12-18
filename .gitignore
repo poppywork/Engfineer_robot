@@ -1,0 +1,8 @@
+/build/
+/install/
+/log/
+
+/.runtime/
+/data/grasp_records/
+/data/rosbags/
+/data/graspgenx_training/

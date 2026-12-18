@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Find the shared Isaac runtime, then replace this process with the simulation."""
+import argparse
+import os
+from pathlib import Path
+import sys
+
+try:
+    import isaac_sim_world
+except ImportError:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import isaac_sim_world
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, add_help=False)
+    parser.add_argument("--urdf", type=Path)
+    parser.add_argument("--config", type=Path)
+    known, remaining = parser.parse_known_args()
+    if "--ros-args" in remaining:
+        remaining = remaining[:remaining.index("--ros-args")]
+    source = Path(isaac_sim_world.__file__).resolve().parent.parent
+    try:
+        from ament_index_python.packages import get_package_share_directory
+        share = Path(get_package_share_directory("isaac_sim_world"))
+        description = Path(get_package_share_directory("rm_description"))
+    except (ImportError, LookupError):
+        share, description = source, source.parent / "description"
+    urdf = (known.urdf or description / "urdf/engineer_camera.urdf").absolute()
+    config = (known.config or share / "config/world.json").absolute()
+    runtime = Path(os.environ.get("ISAAC_BAG_RUNTIME", Path.home() / ".local/share/isaac-bag-demo"))
+    interpreter = Path(os.environ.get("ISAAC_ENGINEER_PYTHON") or os.environ.get("ISAAC_BAG_ISAAC_PYTHON") or runtime / "6.2/bin/python").expanduser().absolute()
+    if not os.access(interpreter, os.X_OK):
+        parser.error("找不到 Isaac Python，请设置 ISAAC_ENGINEER_PYTHON=/实际安装路径/python.sh")
+    if not urdf.is_file() or not config.is_file():
+        parser.error(f"找不到 URDF 或场景配置：{urdf}, {config}")
+    headless = "--headless" in remaining
+    experience = share / "config" / ("physics.kit" if headless and "--camera" not in remaining else "world.kit")
+    environment = dict(os.environ, PYTHONDONTWRITEBYTECODE="1", PYTHONUNBUFFERED="1")
+    # ROS Humble's Python/C++ libraries must not leak into Isaac's Python 3.12.
+    for key in ("PYTHONPATH", "LD_LIBRARY_PATH", "AMENT_PREFIX_PATH", "CMAKE_PREFIX_PATH"):
+        environment.pop(key, None)
+    environment["PYTHONPATH"] = str(source)
+    command = [str(interpreter), "-m", "isaac_sim_world.simulation", "--urdf", str(urdf),
+               "--config", str(config), "--experience", str(experience),
+               "--asset", str(share / "assets/energyunit.stl"), *remaining]
+    extensions = Path(os.environ.get("ISAAC_BAG_EXTENSIONS", runtime / "extscache-staged"))
+    if extensions.is_dir():
+        command += ["--ext-folder", str(extensions), "--/app/extensions/registryEnabled=false"]
+    command += ["--/app/isTestRun=true"]
+    work = Path(os.environ.get("ISAAC_ENGINEER_WORK_DIR", source.parent.parent / ".runtime/isaac_sim_world"))
+    work.mkdir(parents=True, exist_ok=True)
+    os.chdir(work)
+    os.execve(str(interpreter), command, environment)
+
+
+if __name__ == "__main__":
+    main()

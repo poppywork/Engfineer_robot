@@ -1,0 +1,121 @@
+Panels:
+  - Class: grasp_control/Panel
+    Name: 抓取控制
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: 参考网格
+      Alpha: 0.38
+      Cell Size: 0.1
+      Normal Cell Count: 0
+      Plane Cell Count: 16
+      Color: 90; 122; 148
+      Enabled: true
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: 实时相机点云
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /grasp_control/live_cloud
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 1
+      Color Transformer: RGB8
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+      Alpha: 0.68
+    - Class: rviz_default_plugins/RobotModel
+      Name: 机械臂
+      Enabled: true
+      Value: true
+      Description Source: Topic
+      Description Topic:
+        Value: /grasp_control/robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Depth: 1
+      TF Prefix: gc_model
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 目标点云
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /grasp_control/view/cloud
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 抓取位姿
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /grasp_control/view/grasps
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 夹爪模型
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /grasp_control/view/tool
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 规划轨迹
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /grasp_control/view/path
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 坐标说明
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /grasp_control/view/reference
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+  Enabled: true
+  Global Options:
+    Background Color: 19; 30; 43
+    Fixed Frame: base_link
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.64
+      Focal Point:
+        X: 0.12
+        Y: -0.15
+        Z: 0.32
+      Name: Current View
+      Near Clip Distance: 0.01
+      Pitch: 0.38
+      Target Frame: <Fixed Frame>
+      Yaw: 3.65
+    Saved: ~
+Window Geometry:
+  Height: 950
+  Width: 1500
+  X: 50
+  Y: 35
+  Hide Left Dock: false
+  Hide Right Dock: false

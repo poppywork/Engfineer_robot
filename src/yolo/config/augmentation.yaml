@@ -1,0 +1,10 @@
+seed: 20261215
+# One-based indices in sorted raw PNG filenames. Keep adjacent views together.
+validation: [13, 14, 18, 19, 20, 21, 31, 32, 33, 34, 49, 50]
+min_visible: 0.80
+jpeg_quality: 96
+rotation: 20
+translation: 0.10
+perspective: 0.045
+train: [original, rotate_left, rotate_right, smaller, larger, flip, shift, perspective_a, perspective_b, bright, dark, contrast, gamma, hsv, shadow, noise, blur, motion, mixed_a, mixed_b]
+robustness: [rotate_left, larger, shift, perspective_a, bright, dark, gamma, shadow, noise, motion]

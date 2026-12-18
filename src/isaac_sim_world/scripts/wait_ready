@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""Wait for a measured physics state before configuring the original hardware plugin."""
+import argparse
+import time
+from isaac_sim_world.transport import request
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--socket", required=True)
+args, _ = parser.parse_known_args()
+deadline = time.monotonic() + 90
+while time.monotonic() < deadline:
+    try:
+        if request(args.socket, {"op": "state"}, timeout=.5)["ready"]:
+            raise SystemExit(0)
+    except (OSError, ValueError):
+        pass
+    time.sleep(.2)
+raise SystemExit("Isaac simulation did not become ready within 90 seconds")

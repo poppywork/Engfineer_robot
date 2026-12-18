@@ -1,0 +1,5 @@
+grasp_generation:
+  ros__parameters:
+    samples: 200
+    min_cloud_points: 64
+    min_inside_points: 5

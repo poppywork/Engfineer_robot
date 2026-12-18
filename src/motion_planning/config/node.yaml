@@ -1,0 +1,6 @@
+motion_planning:
+  ros__parameters:
+    retreat_m: 0.08
+    max_candidates: 10
+    joint_timeout_s: 1.0
+    cuda_graph: true

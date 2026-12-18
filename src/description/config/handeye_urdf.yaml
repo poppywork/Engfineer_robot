@@ -1,0 +1,24 @@
+# 从 URDF 的固定关节推导，仅供模型预览和标定初值使用。
+# 安装位置由图片估算，未经实测。请勿直接用于实机抓取或替代标定结果。
+source: urdf_estimate
+calibrated: false
+urdf_package: rm_description
+urdf_path: urdf/engineer_camera.urdf
+urdf_sha256: 375857fade4fa2b2ac3099e9159a62c4a5d524d94c2dccdd83b1aa3b13907e6e
+fixed_joints: [joint_camera_mount, joint_camera_optical]
+
+# 将相机光学系中的点变换到 link_4。采用列向量，四元数顺序为 x, y, z, w。
+parent_frame: link_4
+child_frame: camera_color_optical_frame
+translation_unit: m
+translation_xyz: [0.05, 0.0, 0.062]
+quaternion_xyzw: [0.0, 0.0, 0.707106781186548, 0.707106781186548]
+
+# p_link4 = T_link4_camera @ [x_camera, y_camera, z_camera, 1]^T
+# T_base_camera(t) = T_base_link4(t) @ T_link4_camera
+# T_base_link4(t) 取拍摄时刻 joint_1 至 joint_4 的正运动学结果。
+T_link4_camera:
+  - [0.0, -1.0, 0.0, 0.05]
+  - [1.0, 0.0, 0.0, 0.0]
+  - [0.0, 0.0, 1.0, 0.062]
+  - [0.0, 0.0, 0.0, 1.0]

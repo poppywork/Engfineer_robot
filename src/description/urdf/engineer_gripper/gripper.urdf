@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="engineer_gripper">
+  <link name="link_6">
+    <inertial>
+      <origin xyz="0.000102227477112693 5.49284346773593E-06 0.0411118099063955" rpy="0 0 0" />
+      <mass value="0.129480094441637" />
+      <inertia ixx="4.51891550011033E-05" ixy="5.3976352098191E-10" ixz="-2.35050282125791E-08" iyy="0.000232829405238604" iyz="8.89992440020667E-09" izz="0.000255481793403549" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/link_6.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_gripper_up">
+    <inertial>
+      <origin xyz="0.0083932168000731 -0.0010841758069529 -0.0718783541077461" rpy="0 0 0" />
+      <mass value="0.0740919747276391" />
+      <inertia ixx="1.65736896989218E-05" ixy="-1.13479059082368E-08" ixz="1.84490869096458E-06" iyy="3.67103204844643E-05" iyz="4.75930254646595E-08" izz="2.74771531788551E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/link_gripper_up.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/link_gripper_up.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_gripper_up" type="prismatic">
+    <origin xyz="0 0 0.101" rpy="3.14159265358979 1.5707963267949 0" />
+    <parent link="link_6" />
+    <child link="link_gripper_up" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.03" upper="0" effort="2.5" velocity="2" />
+  </joint>
+  <link name="link_gripper_down">
+    <inertial>
+      <origin xyz="0.00745363380751052 0.0010841758069837 0.0718783541077476" rpy="0 0 0" />
+      <mass value="0.0740919747276391" />
+      <inertia ixx="1.65736896989218E-05" ixy="1.13479059083673E-08" ixz="-1.84490869096458E-06" iyy="3.67103204844644E-05" iyz="4.75930254646657E-08" izz="2.74771531788552E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/link_gripper_down.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/link_gripper_down.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_gripper_down" type="prismatic">
+    <origin xyz="0 0 0.101" rpy="3.14159265358979 1.5707963267949 0" />
+    <parent link="link_6" />
+    <child link="link_gripper_down" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.03" upper="0.03" effort="2.5" velocity="2" />
+    <mimic joint="joint_gripper_up" multiplier="-1.0" />
+  </joint>
+</robot>

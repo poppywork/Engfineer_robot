@@ -1,0 +1,19 @@
+[package]
+title = "Engineer Tabletop Physics"
+version = "0.1.0"
+[dependencies]
+"isaacsim.simulation_app" = {}
+"omni.kit.loop-isaac" = {}
+"omni.kit.usd.layers" = {}
+"omni.physics.physx" = {}
+"omni.physics.stageupdate" = {}
+[settings]
+renderer.gpuEnumeration.glInterop.enabled = false
+[settings.app]
+name = "Engineer Tabletop"
+settings.persistent = false
+file.ignoreUnsavedStage = true
+useFabricSceneDelegate = false
+runLoops.main.manualModeEnabled = true
+[settings.app.exts.folders]
+'++' = ["${exe-path}/../apps", "${exe-path}/../exts", "${exe-path}/../extscache", "${exe-path}/../extsUser", "${exe-path}/../extsDeprecated"]

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -eo pipefail
+prefix=$(ros2 pkg prefix grasp_generation)
+source "$prefix/lib/grasp_generation/runtime.sh"
+export OPENBLAS_NUM_THREADS=1
+exec "$ENGINEER_PYTHON" -Bu -m graspgenx_training.cli "$@"

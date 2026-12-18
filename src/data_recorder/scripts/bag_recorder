@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# The Orbbec SDK is installed in the existing RGB-D camera environment.
+exec "$HOME/.local/share/energy-lora/bin/python" -Bs -u -m data_recorder.recorder "$@"

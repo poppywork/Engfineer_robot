@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+envdir="$HOME/.local/share/energy-lora"
+export PYTHONDONTWRITEBYTECODE=1 YOLO_CONFIG_DIR="$envdir/ultralytics-config"
+export YOLO_OFFLINE=true YOLO_AUTOINSTALL=false OMP_NUM_THREADS=4
+exec "$envdir/bin/python" -s -u -m isaac_sim_world.vision "$@"

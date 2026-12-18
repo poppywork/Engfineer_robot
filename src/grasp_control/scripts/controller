@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(ros2 pkg prefix grasp_generation)/lib/grasp_generation/runtime.sh"
+source "$(ros2 pkg prefix motion_planning)/lib/motion_planning/runtime.sh"
+exec "$ENGINEER_PYTHON" -u -m grasp_workcell.controller "$@"

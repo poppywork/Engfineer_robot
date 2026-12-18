@@ -1,0 +1,29 @@
+[package]
+title = "Engineer Tabletop"
+version = "0.1.0"
+[dependencies]
+"isaacsim.simulation_app" = {}
+"omni.kit.loop-isaac" = {}
+"omni.kit.usd.layers" = {}
+"omni.physics.physx" = {}
+"omni.physics.stageupdate" = {}
+"omni.kit.uiapp" = {}
+"omni.kit.viewport.window" = {}
+"omni.kit.viewport.utility" = {}
+"omni.kit.manipulator.camera" = {}
+"omni.hydra.rtx" = {}
+[settings]
+renderer.enabled = "rtx"
+renderer.active = "rtx"
+renderer.gpuEnumeration.glInterop.enabled = false
+exts."omni.kit.viewport.window".bindings.camera.TumbleGesture = "Any LeftButton"
+[settings.app]
+name = "Engineer Tabletop"
+window.title = "Engineer Tabletop"
+settings.persistent = false
+file.ignoreUnsavedStage = true
+useFabricSceneDelegate = false
+runLoops.main.manualModeEnabled = true
+viewport.defaults.guide.grid.visible = false
+[settings.app.exts.folders]
+'++' = ["${exe-path}/../apps", "${exe-path}/../exts", "${exe-path}/../extscache", "${exe-path}/../extsUser", "${exe-path}/../extsDeprecated"]

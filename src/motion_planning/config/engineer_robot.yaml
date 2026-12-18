@@ -1,0 +1,49 @@
+robot_cfg:
+  kinematics:
+    format_version: 2.0
+    use_global_cumul: true
+    base_link: base_link
+    # Resolved from the rm_description package by motion_planning.robot.
+    urdf_path: urdf/engineer_camera.urdf
+    collision_spheres: config/engineer_camera_96.yml
+    collision_sphere_buffer: 0.0
+    tool_frames:
+    - tcp_link
+    # Additional self-collision exclusions beyond direct parent-child links.
+    self_collision_ignore:
+      link_2:
+      - link_4
+      link_4:
+      - link_2
+    # Collision links, parent-child exclusions and buffers follow the URDF.
+    cspace:
+      joint_names:
+      - joint_1
+      - joint_2
+      - joint_3
+      - joint_4
+      - joint_5
+      - joint_6
+      cspace_distance_weight:
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      null_space_weight:
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      - 1.0
+      max_acceleration: 6.0
+      max_jerk: 500.0
+      default_joint_position:
+      - 0.0
+      - 0.8
+      - -1.2
+      - 0.0
+      - 0.4
+      - 0.0

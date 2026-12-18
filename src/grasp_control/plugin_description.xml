@@ -1,0 +1,5 @@
+<library path="grasp_panel">
+  <class name="grasp_control/Panel" type="grasp_control::Panel" base_class_type="rviz_common::Panel">
+    <description>抓取工作台</description>
+  </class>
+</library>

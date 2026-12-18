@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="engineer_camera">
+  <link name="base_link">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0134385505736498 -0.00304549012537839 0.00527851539396692" />
+      <mass value="3.72364431753372" />
+      <inertia ixx="0.00715056789835853" ixy="6.39915290884486E-06" ixz="0.000317938339274119" iyy="0.0136651717495427" iyz="-4.23089048209022E-06" izz="0.019571753387649" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.866666666666667 0.909803921568627 1 1" />
+      </material>
+    </visual>
+    <collision name="sphere_0">
+      <origin xyz="0.14811761182701663 0.1648641647993771 -0.012541911314033533" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0874348" />
+      </geometry>
+    </collision>
+    <collision name="sphere_1">
+      <origin xyz="0.0688256 -0.0764152 -0.013612388455170469" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0932109" />
+      </geometry>
+    </collision>
+    <collision name="sphere_2">
+      <origin xyz="-0.0790942 0.2416981 -0.0243263" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0958185" />
+      </geometry>
+    </collision>
+    <collision name="sphere_3">
+      <origin xyz="-0.0994393 -0.2209554 -0.0108763" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0981591" />
+      </geometry>
+    </collision>
+    <collision name="sphere_4">
+      <origin xyz="0.2373486 -0.0772085 -0.0131062" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0957788" />
+      </geometry>
+    </collision>
+    <collision name="sphere_5">
+      <origin xyz="-0.2439 0.0874686 -0.0231065" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0940562" />
+      </geometry>
+    </collision>
+    <collision name="sphere_6">
+      <origin xyz="0.2449453 0.0951558 -0.0072775" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0941291" />
+      </geometry>
+    </collision>
+    <collision name="sphere_7">
+      <origin xyz="-0.1174674 0.0673481 -0.0078462" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0978213" />
+      </geometry>
+    </collision>
+    <collision name="sphere_8">
+      <origin xyz="-0.227296 0.2293078 -0.0187746" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0931398" />
+      </geometry>
+    </collision>
+    <collision name="sphere_9">
+      <origin xyz="-0.2282669 -0.2252537 -0.0087158" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0942203" />
+      </geometry>
+    </collision>
+    <collision name="sphere_10">
+      <origin xyz="0.1953815 0.215756 -0.003619642432992654" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0855424" />
+      </geometry>
+    </collision>
+    <collision name="sphere_11">
+      <origin xyz="0.0753952 0.0861885 -0.020342927097872252" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0921299" />
+      </geometry>
+    </collision>
+    <collision name="sphere_12">
+      <origin xyz="-0.0976724 -0.0727027 -0.0122428" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0964533" />
+      </geometry>
+    </collision>
+    <collision name="sphere_13">
+      <origin xyz="-0.0109116 0.0794679 0.0148914" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0948115" />
+      </geometry>
+    </collision>
+    <collision name="sphere_14">
+      <origin xyz="0.0903184 0.2482039 -0.0175" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0927594" />
+      </geometry>
+    </collision>
+    <collision name="sphere_15">
+      <origin xyz="0.1720738 -0.1736014 -0.01525153641213224" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0881863" />
+      </geometry>
+    </collision>
+    <collision name="sphere_16">
+      <origin xyz="0.1496228 -0.2689872 -0.0115567" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0783688" />
+      </geometry>
+    </collision>
+    <collision name="sphere_17">
+      <origin xyz="-0.2417371 -0.0740945 -0.0280755" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.1007663" />
+      </geometry>
+    </collision>
+    <collision name="sphere_18">
+      <origin xyz="0.253463 -0.2184561 -0.0065036" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0821808" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="link_1">
+    <inertial>
+      <origin rpy="0 0 3.1416" xyz="9.3842E-05 0.04132 0.05655" />
+      <mass value="0.45604" />
+      <inertia ixx="0.00047426" ixy="4.8904E-09" ixz="-2.522E-08" iyy="0.00088038" iyz="8.5229E-09" izz="0.00054714" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision name="sphere_19">
+      <origin xyz="0.0041468252905923035 0.02176402911001261 0.059763924813235614" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.07229572506221889" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_1" type="revolute">
+    <origin rpy="0 0 0" xyz="0.0175 0 0.0877" />
+    <parent link="base_link" />
+    <child link="link_1" />
+    <axis xyz="0 0 -1" />
+    <limit effort="15" lower="-2.4" upper="2.4" velocity="3" />
+  </joint>
+  <link name="link_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0010357 0.16601 -0.019681" />
+      <mass value="0.48715" />
+      <inertia ixx="0.0015816" ixy="1.5472E-12" ixz="-9.6087E-12" iyy="0.00025228" iyz="-1.4099E-06" izz="0.0017123" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.86667 0.9098 1 1" />
+      </material>
+    </visual>
+    <collision name="sphere_20">
+      <origin xyz="-0.0036512 0.2911471 -0.0124611" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.044063" />
+      </geometry>
+    </collision>
+    <collision name="sphere_21">
+      <origin xyz="-0.0084906 0.2271678 -0.0106942" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0467681" />
+      </geometry>
+    </collision>
+    <collision name="sphere_22">
+      <origin xyz="0.0062539 0.0777908 -0.0164641" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0455831" />
+      </geometry>
+    </collision>
+    <collision name="sphere_23">
+      <origin xyz="0.0089494 0.1872959 -0.018524" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0429098" />
+      </geometry>
+    </collision>
+    <collision name="sphere_25">
+      <origin xyz="0.0062539 0.12325801025713254 -0.0164641" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.052982947611606025" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_2" type="revolute">
+    <origin rpy="1.5708 -1.07 0" xyz="0 0.004 0.07" />
+    <parent link="link_1" />
+    <child link="link_2" />
+    <axis xyz="0 0 -1" />
+    <limit effort="25" lower="-0.01" upper="2.1" velocity="3" />
+  </joint>
+  <link name="link_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-0.0118768320589734 0.0477299194989149 -0.0725029850061127" />
+      <mass value="0.776553300490624" />
+      <inertia ixx="0.000893690734979988" ixy="9.03305786115549E-05" ixz="-8.55715568526622E-07" iyy="0.000498404261165277" iyz="-1.01749215864213E-06" izz="0.00101473433424305" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="sphere_26">
+      <origin xyz="-0.0266394 0.1246993 -0.0796" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0623" />
+      </geometry>
+    </collision>
+    <collision name="sphere_27">
+      <origin xyz="-0.025198234300098377 0.06714850000000003 -0.0820944" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0592469" />
+      </geometry>
+    </collision>
+    <collision name="sphere_28">
+      <origin xyz="0.002383355483848826 0.0067677999999999905 -0.07684166955947201" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0581005" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_3" type="revolute">
+    <origin rpy="-3.1416 0 0.5" xyz="0 0.295 -0.01785" />
+    <parent link="link_2" />
+    <child link="link_3" />
+    <axis xyz="0 0 1" />
+    <limit effort="20" lower="-2.65" upper="0.01" velocity="3" />
+  </joint>
+  <link name="link_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="6.26535718445398E-09 0.00274253479861807 0.0442589295138115" />
+      <mass value="0.302533257616353" />
+      <inertia ixx="0.00021823253185355" ixy="-2.32696865434348E-12" ixz="1.85826878430846E-08" iyy="0.000256772532060412" iyz="-4.41659088026926E-09" izz="0.000137169114612588" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="sphere_29">
+      <origin xyz="0.009486376397925711 -0.0022716000000000056 0.01764181218277666" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0440238" />
+      </geometry>
+    </collision>
+    <collision name="sphere_30">
+      <origin xyz="-0.0197539 0.0264383 0.0682558" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0318045" />
+      </geometry>
+    </collision>
+    <collision name="sphere_31">
+      <origin xyz="0.022028 -0.0167022 0.0242663" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0345582" />
+      </geometry>
+    </collision>
+    <collision name="sphere_32">
+      <origin xyz="-0.0171606 -0.0122054 0.0656488" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0426976" />
+      </geometry>
+    </collision>
+    <collision name="sphere_33">
+      <origin xyz="0.0216702 -0.0180297 0.0670315" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0328425" />
+      </geometry>
+    </collision>
+    <collision name="sphere_34">
+      <origin xyz="-0.0231298 0.0180753 0.021302" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0325421" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_4" type="revolute">
+    <origin rpy="-1.5708 0 0" xyz="-0.0245 0.14948 -0.0795" />
+    <parent link="link_3" />
+    <child link="link_4" />
+    <axis xyz="0 0 -1" />
+    <limit effort="10" lower="-3.14" upper="3.14" velocity="3" />
+  </joint>
+  <link name="link_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="-6.28654975270981E-05 0.00300926963457049 0.00548619786266309" />
+      <mass value="0.0720775389792273" />
+      <inertia ixx="3.74070594510398E-05" ixy="2.35014046897419E-08" ixz="-5.40021935442462E-10" iyy="5.12219486976074E-05" iyz="-4.30863032019683E-09" izz="2.87374727709907E-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_5.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision name="sphere_36">
+      <origin xyz="-0.0040056000000000536 0.004421700000000028 0.0005181439893814088" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.04366494604424198" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_5" type="revolute">
+    <origin rpy="1.5708 0 0" xyz="0 0 0.1215" />
+    <parent link="link_4" />
+    <child link="link_5" />
+    <axis xyz="0 0 -1" />
+    <limit effort="10" lower="-1.8" upper="1.8" velocity="3" />
+  </joint>
+  <link name="link_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.000102227477112693 5.49284346773593E-06 0.0411118099063955" />
+      <mass value="0.129480094441637" />
+      <inertia ixx="4.51891550011033E-05" ixy="5.3976352098191E-10" ixz="-2.35050282125791E-08" iyy="0.000232829405238604" iyz="8.89992440020667E-09" izz="0.000255481793403549" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_6.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision name="sphere_37">
+      <origin xyz="-0.0 0.0274948 0.056421" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0272903" />
+      </geometry>
+    </collision>
+    <collision name="sphere_38">
+      <origin xyz="-0.0199111 3.58e-05 0.0453323" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0266493" />
+      </geometry>
+    </collision>
+    <collision name="sphere_39">
+      <origin xyz="-0.0083941 0.0011191 0.0295895" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0391979" />
+      </geometry>
+    </collision>
+    <collision name="sphere_40">
+      <origin xyz="0.096762 0.0005909 0.056115" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0224696" />
+      </geometry>
+    </collision>
+    <collision name="sphere_41">
+      <origin xyz="-0.0 -0.0278725 0.0546847" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0278461" />
+      </geometry>
+    </collision>
+    <collision name="sphere_42">
+      <origin xyz="-0.0013785 -0.0075133 0.0295658" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0396244" />
+      </geometry>
+    </collision>
+    <collision name="sphere_43">
+      <origin xyz="-0.097026 -0.0015379 0.0562395" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0223652" />
+      </geometry>
+    </collision>
+    <collision name="sphere_44">
+      <origin xyz="0.0013952 0.0073541 0.0287407" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0390283" />
+      </geometry>
+    </collision>
+    <collision name="sphere_45">
+      <origin xyz="0.0600267 -0.0001628 0.0510751" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0240485" />
+      </geometry>
+    </collision>
+    <collision name="sphere_46">
+      <origin xyz="-0.0610324 0.0011251 0.0518604" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0239424" />
+      </geometry>
+    </collision>
+    <collision name="sphere_47">
+      <origin xyz="0.0213074 0.0016791 0.0480925" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0250531" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_6" type="revolute">
+    <origin rpy="-1.5708 1.5708 0" xyz="0 0.029 0" />
+    <parent link="link_5" />
+    <child link="link_6" />
+    <axis xyz="0 0 1" />
+    <limit effort="10" lower="-3" upper="3" velocity="3" />
+  </joint>
+  <link name="link_gripper_up">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.0083932168000731 -0.0010841758069529 -0.0718783541077461" />
+      <mass value="0.0740919747276391" />
+      <inertia ixx="1.65736896989218E-05" ixy="-1.13479059082368E-08" ixz="1.84490869096458E-06" iyy="3.67103204844643E-05" iyz="4.75930254646595E-08" izz="2.74771531788551E-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_gripper_up.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision name="sphere_48">
+      <origin xyz="0.019038797795400964 -0.0057660889393837955 -0.07194870077870365" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.026454" />
+      </geometry>
+    </collision>
+    <collision name="sphere_49">
+      <origin xyz="-0.027804450604464348 -0.00576608893938374 -0.05772133131523938" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.02562064320912144" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_gripper_up" type="prismatic">
+    <origin rpy="3.14159265358979 1.5707963267949 0" xyz="0 0 0.101" />
+    <parent link="link_6" />
+    <child link="link_gripper_up" />
+    <axis xyz="0 0 -1" />
+    <limit effort="2.5" lower="-0.03" upper="0" velocity="2" />
+  </joint>
+  <link name="link_gripper_down">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0.00745363380751052 0.0010841758069837 0.0718783541077476" />
+      <mass value="0.0740919747276391" />
+      <inertia ixx="1.65736896989218E-05" ixy="1.13479059083673E-08" ixz="-1.84490869096458E-06" iyy="3.67103204844644E-05" iyz="4.75930254646657E-08" izz="2.74771531788552E-05" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../meshes/link_gripper_down.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision name="sphere_50">
+      <origin xyz="0.0332723 0.0098645 0.0958725" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.022922400000000002" />
+      </geometry>
+    </collision>
+    <collision name="sphere_51">
+      <origin xyz="-0.0449836 -0.0004352 0.0580326" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0205512" />
+      </geometry>
+    </collision>
+    <collision name="sphere_52">
+      <origin xyz="0.0404611 0.012436 0.0631486" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.023717" />
+      </geometry>
+    </collision>
+    <collision name="sphere_53">
+      <origin xyz="0.0387439 0.02657 0.0205864" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0267812" />
+      </geometry>
+    </collision>
+    <collision name="sphere_54">
+      <origin xyz="-0.023835 0.0009114 0.0708668" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.021957700000000004" />
+      </geometry>
+    </collision>
+    <collision name="sphere_55">
+      <origin xyz="0.002893 0.0103084 0.0774492" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.023131" />
+      </geometry>
+    </collision>
+    <collision name="sphere_56">
+      <origin xyz="0.019236 -0.0009282 0.0553438" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0236807" />
+      </geometry>
+    </collision>
+    <collision name="sphere_57">
+      <origin xyz="-2.57e-05 -0.0098899 0.0775855" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0233545" />
+      </geometry>
+    </collision>
+    <collision name="sphere_58">
+      <origin xyz="0.0329362 -0.0147687 0.0861746" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.0243604" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_gripper_down" type="prismatic">
+    <origin rpy="3.14159265358979 1.5707963267949 0" xyz="0 0 0.101" />
+    <parent link="link_6" />
+    <child link="link_gripper_down" />
+    <axis xyz="0 0 -1" />
+    <limit effort="2.5" lower="-0.03" upper="0.03" velocity="2" />
+    <mimic joint="joint_gripper_up" multiplier="-1.0" />
+  </joint>
+  <link name="camera_link">
+    <visual>
+      <geometry>
+        <box size="0.030 0.090 0.025" />
+      </geometry>
+      <material name="camera_graphite">
+        <color rgba="0.115 0.155 0.20 1" />
+      </material>
+    </visual>
+    <collision name="sphere_59">
+      <origin xyz="0.0004941606433612189 -0.02986399211786623 -2.7755575615628914e-16" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.024701" />
+      </geometry>
+    </collision>
+    <collision name="sphere_60">
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.024701" />
+      </geometry>
+    </collision>
+    <collision name="sphere_61">
+      <origin xyz="0.0 0.03 0.0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.024701" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint_camera_mount" type="fixed">
+    <parent link="link_4" />
+    <child link="camera_link" />
+    <origin xyz="0.050 0 0.047" rpy="3.141592653589793 -1.5707963267948966 0" />
+  </joint>
+  <link name="camera_color_optical_frame" />
+  <joint name="joint_camera_optical" type="fixed">
+    <parent link="camera_link" />
+    <child link="camera_color_optical_frame" />
+    <origin xyz="0.015 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966" />
+  </joint>
+</robot>
